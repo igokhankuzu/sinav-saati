@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-07",
+  "guncelleme": "2026-11-27",
   "kaynak": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
   "sinavlar": {
     "ALES": [
@@ -17,7 +17,8 @@
     "YDS": [
       "2026-04-05",
       "2026-11-22",
-      "2027-03-28"
+      "2027-03-28",
+      "2027-11-21"
     ]
   }
 }
